@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home network hardening checklist — SiberAI Security Checklists</title>
+  <meta name="description" content="A practical checklist for hardening a home or small office network you administer: router settings, Wi-Fi, IoT isolation, and updates.">
+  <meta property="og:title" content="Home network hardening checklist — SiberAI Security Checklists">
+  <meta property="og:description" content="A practical checklist for hardening a home or small office network you administer: router settings, Wi-Fi, IoT isolation, and updates.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">SiberAI Security Checklists</a>
+    <nav><a href="index.html">All checklists</a> · <a href="https://siberai.net/en">siberai.net</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<nav class="crumb"><a href="index.html">Checklists</a> · Home network</nav>
+<h1>Home network hardening checklist</h1>
+<p>This list is for a network you own or are paid to administer — a flat, a small office, a lab you built. It is not a licence to scan a neighbour’s Wi-Fi, an ISP’s range, or a workplace you do not manage. Change one thing at a time and write down what you did.</p>
+<h2>Before you touch the router</h2>
+<ol class="checks">
+<li>Confirm you can reach the admin interface from a device on the LAN, and that remote (WAN-side) administration is off unless you have a specific, documented reason to leave it on.</li>
+<li>Record the current firmware version and the vendor’s support page, so you can tell whether the device still receives security updates. A router that no longer gets patches is a replacement candidate, not a project.</li>
+<li>Set a unique administrator password. Do not reuse the Wi-Fi passphrase or a password you use on the web. Store it in a password manager.</li>
+<li>If the device shipped with a default admin name such as <code>admin</code>, change it when the firmware allows.</li>
+</ol>
+<h2>Wi-Fi and guests</h2>
+<ol class="checks">
+<li>Use WPA3 if every client supports it; otherwise WPA2-Personal with a long, random passphrase. Do not enable outdated WEP or open networks for daily use.</li>
+<li>Put visitors and awkward IoT gadgets (cameras, bulbs, speakers) on a guest or isolated SSID that cannot reach your work laptops or network storage.</li>
+<li>Turn off WPS push-button and PIN enrolment. It is convenient and it has a long history of being abused.</li>
+<li>Disable UPnP on the WAN side unless a device you trust still requires it; many consumer routers have granted surprising port mappings through UPnP.</li>
+</ol>
+<h2>Devices and hygiene</h2>
+<ol class="checks">
+<li>Inventory what is actually on the network: phones, laptops, printers, NAS, smart TVs. A name and a MAC address in a note is enough to start.</li>
+<li>Turn on automatic updates for operating systems you administer, and check that they actually ran this month.</li>
+<li>For a small lab, keep deliberately vulnerable practice systems on a host-only or internal virtual network, not on the same SSID as your email laptop.</li>
+</ol>
+<p class="note">If you use an assistant such as <a href="https://siberai.net/en">SiberAI</a> to turn this list into a household runbook, keep WAN IP addresses, admin passwords and screenshots of the live router out of the prompt. The <a href="https://siberai.net/en/security">SiberAI security notes</a> are a sensible reminder of that boundary. This page is a household checklist, not a substitute for official product documentation such as the <a href="https://siberai.net/en/docs/quickstart">quickstart</a>.</p>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>These checklists are educational. They are not a penetration test, a compliance certification, or permission to touch a system you do not administer. Official product documentation: <a href="https://siberai.net/en">siberai.net</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

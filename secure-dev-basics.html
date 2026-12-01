@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure development basics checklist — SiberAI Security Checklists</title>
+  <meta name="description" content="A defensive checklist for everyday software work: secrets, dependencies, access checks, and logging, written for people who maintain a codebase.">
+  <meta property="og:title" content="Secure development basics checklist — SiberAI Security Checklists">
+  <meta property="og:description" content="A defensive checklist for everyday software work: secrets, dependencies, access checks, and logging, written for people who maintain a codebase.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">SiberAI Security Checklists</a>
+    <nav><a href="index.html">All checklists</a> · <a href="https://siberai.net/en">siberai.net</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<nav class="crumb"><a href="index.html">Checklists</a> · Secure development basics</nav>
+<h1>Secure development basics checklist</h1>
+<p>These are habits for a repository you own or contribute to under agreed rules. They are prevention prompts, not a catalogue of exploits, and they do not replace a formal review of a high-risk system.</p>
+<h2>Secrets and configuration</h2>
+<ol class="checks">
+<li>Keep API keys, database passwords and signing secrets out of the repo, including example files and CI logs. Use environment variables or a secret store.</li>
+<li>Scan the history once if the project is older than the habit: a key committed “for a minute” is still in the history until you rotate it.</li>
+<li>Give each environment (laptop, staging, production) its own credentials, and make production keys harder to reach.</li>
+</ol>
+<h2>The application itself</h2>
+<ol class="checks">
+<li>Default to denying access, then allow a named role. Check authorisation on the server for every action that reads or changes someone else’s data — not only in the user interface.</li>
+<li>Use the parameterised queries or official APIs your language already provides for databases. Do not assemble SQL, LDAP or shell strings from user input.</li>
+<li>Treat every new dependency as a trust decision: pin versions, review what you add, and have a way to hear about advisories.</li>
+<li>Turn on the security headers and HTTPS settings your framework documents, and do not disable certificate checks to “make a demo work”.</li>
+</ol>
+<h2>After you ship a change</h2>
+<ol class="checks">
+<li>Log authentication failures, authorisation failures and admin actions with enough detail to tell a story later, and without writing passwords or card numbers into the log.</li>
+<li>Have a rollback path that does not require the person who shipped the bug to be awake and at a keyboard.</li>
+</ol>
+<p class="note">Language models can suggest a checklist or a test name; they should not be given production secrets “so they can see the bug”. <a href="https://siberai.net/en/security">SiberAI’s security notes</a> and the <a href="https://siberai.net/en/docs/quickstart">quickstart</a> are the right official pages if you also use that product in a development workflow.</p>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>These checklists are educational. They are not a penetration test, a compliance certification, or permission to touch a system you do not administer. Official product documentation: <a href="https://siberai.net/en">siberai.net</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

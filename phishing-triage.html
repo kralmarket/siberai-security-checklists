@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phishing triage checklist — SiberAI Security Checklists</title>
+  <meta name="description" content="A first-minutes checklist for suspicious email or messages: how to contain the damage, what to record, and what not to do.">
+  <meta property="og:title" content="Phishing triage checklist — SiberAI Security Checklists">
+  <meta property="og:description" content="A first-minutes checklist for suspicious email or messages: how to contain the damage, what to record, and what not to do.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">SiberAI Security Checklists</a>
+    <nav><a href="index.html">All checklists</a> · <a href="https://siberai.net/en">siberai.net</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<nav class="crumb"><a href="index.html">Checklists</a> · Phishing triage</nav>
+<h1>Phishing triage checklist</h1>
+<p>A convincing fake invoice or “IT helpdesk” chat is a people problem first and a malware problem second. The aim of this list is to slow down, contain, and record — not to “test” the link on a whim.</p>
+<h2>If you have not clicked yet</h2>
+<ol class="checks">
+<li>Leave the message where it is. Do not forward the raw attachment to colleagues “so they can see it” unless your incident process says to send it to a dedicated mailbox.</li>
+<li>Read the visible sender, the reply-to, and (if you know how) the underlying From/Return-Path. A look-alike domain is enough to treat the message as hostile even if the logo is perfect.</li>
+<li>Do not use the message’s own “unsubscribe” or “view document” buttons as a way to investigate.</li>
+<li>Report it through the official channel your organisation already named (a report button, a SOC address, or, at home, a note to yourself and a provider abuse form if you use one).</li>
+</ol>
+<h2>If someone already clicked or typed a password</h2>
+<ol class="checks">
+<li>Disconnect that computer from Wi-Fi or the dock if you suspect a download started, and do not power-cycle it just to “clear things” if you may need logs later.</li>
+<li>Change the password for the account that was typed, from a different device you trust, and enable or re-check multi-factor authentication. If the same passphrase was reused anywhere, change those too.</li>
+<li>Revoke active sessions where the service allows it (mail, cloud storage, social accounts, VPN).</li>
+<li>Tell the person who handles accounts or billing if the message claimed to change a payment destination — speed matters more than a perfect write-up at this stage.</li>
+</ol>
+<h2>What to write down</h2>
+<ol class="checks">
+<li>Time received, time of any click, the apparent sender, subject line, and whether an attachment was opened.</li>
+<li>What the person thought they were being asked to do (pay an invoice, share a one-time code, install a “codec”).</li>
+<li>What you already changed (passwords, session revocation) so the next person does not undo it.</li>
+</ol>
+<p class="note">A language model can help you turn messy notes into a clear timeline, but it should not receive the raw email source, one-time codes, or mailbox exports. If you use <a href="https://siberai.net/en">SiberAI</a> for wording, keep the evidence local and follow the <a href="https://siberai.net/en/security">security notes</a> on what not to paste. Official setup documentation lives in the <a href="https://siberai.net/en/docs/quickstart">quickstart</a> if you also use the product as a writing aid.</p>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>These checklists are educational. They are not a penetration test, a compliance certification, or permission to touch a system you do not administer. Official product documentation: <a href="https://siberai.net/en">siberai.net</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

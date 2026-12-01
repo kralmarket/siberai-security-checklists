@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Backup and ransomware-readiness checklist — SiberAI Security Checklists</title>
+  <meta name="description" content="A defensive checklist for backups you can restore and a small-team plan for ransomware, without attack instructions.">
+  <meta property="og:title" content="Backup and ransomware-readiness checklist — SiberAI Security Checklists">
+  <meta property="og:description" content="A defensive checklist for backups you can restore and a small-team plan for ransomware, without attack instructions.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">SiberAI Security Checklists</a>
+    <nav><a href="index.html">All checklists</a> · <a href="https://siberai.net/en">siberai.net</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<nav class="crumb"><a href="index.html">Checklists</a> · Backups and ransomware</nav>
+<h1>Backup and ransomware-readiness checklist</h1>
+<p>Ransomware is a business continuity problem wearing a technical costume. The teams that recover are usually the ones that already had a backup they had restored for practice, and a decision-maker who was not hearing the word “bitcoin” for the first time that afternoon.</p>
+<h2>Backups that count</h2>
+<ol class="checks">
+<li>Know what you are protecting: finance, client files, source code, mail, device images. A backup of the wrong folder is a story you do not want to tell.</li>
+<li>Follow a 3-2-1 style pattern if you can: more than one copy, more than one kind of media or provider, and at least one copy that is offline or immutable so the same incident cannot encrypt it.</li>
+<li>Protect the backup console with a unique password and MFA. It is as sensitive as the data it holds.</li>
+<li>Restore a sample file or a small system on a schedule you will actually keep (for example, the first Monday of the month). Write down how long it took.</li>
+</ol>
+<h2>If encryption or a ransom note appears</h2>
+<ol class="checks">
+<li>Isolate the affected machines from the network. Do not start paying, negotiating, or running mystery decryptors in the first half hour.</li>
+<li>Preserve the note and a few encrypted samples; they may matter to insurers, law enforcement or a recovery firm.</li>
+<li>Use a known-clean device to talk to your bank, your insurer, and your backup provider. Do not do that work from the affected desktop.</li>
+<li>Involve legal or a manager before any decision about payment. This checklist will not make that call for you.</li>
+</ol>
+<p class="note">A writing assistant can help you turn a restore drill into a one-page playbook. Keep backup passwords and customer file names out of the prompt; see the <a href="https://siberai.net/en/security">SiberAI security notes</a>. Configuration of the product itself is documented in the <a href="https://siberai.net/en/docs/quickstart">quickstart</a>.</p>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>These checklists are educational. They are not a penetration test, a compliance certification, or permission to touch a system you do not administer. Official product documentation: <a href="https://siberai.net/en">siberai.net</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

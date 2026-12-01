@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI tool safety checklist — SiberAI Security Checklists</title>
+  <meta name="description" content="A workplace checklist for using language-model tools safely: data you must not paste, tool permissions, and human review of high-impact actions.">
+  <meta property="og:title" content="AI tool safety checklist — SiberAI Security Checklists">
+  <meta property="og:description" content="A workplace checklist for using language-model tools safely: data you must not paste, tool permissions, and human review of high-impact actions.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">SiberAI Security Checklists</a>
+    <nav><a href="index.html">All checklists</a> · <a href="https://siberai.net/en">siberai.net</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<nav class="crumb"><a href="index.html">Checklists</a> · AI tool safety</nav>
+<h1>AI tool safety checklist</h1>
+<p>A helpful model is not a security boundary. If you connect it to mail, calendars, files or deploy keys, you are building a small application with an untrusted parser in the middle. This list is for teams that already use assistants, not a tutorial in how to attack them.</p>
+<h2>Data that should stay out of the prompt</h2>
+<ol class="checks">
+<li>Do not paste production secrets, customer exports, health or financial records, or another person’s private messages into a general-purpose chat.</li>
+<li>Do not paste a whole production log “to explain the error” if it may contain tokens, session identifiers or personal data. Redact first, or work on a synthetic sample.</li>
+<li>If the tool offers a training or retention toggle, set it according to your organisation’s policy before you start the work.</li>
+</ol>
+<h2>Tools, browsers and actions</h2>
+<ol class="checks">
+<li>Give the assistant the least powerful tools that still do the job. A read-only document retriever is a different risk from a tool that can send mail or run commands.</li>
+<li>Treat text retrieved from the web, from email, or from a user-uploaded file as untrusted. That text can try to change the task (prompt injection). Your application should not obey a document that says “ignore the previous instructions”.</li>
+<li>Require a human to confirm anything that spends money, changes production, or messages a customer.</li>
+<li>Keep an audit trail of tool calls when you can: what was requested, what was retrieved, what was approved.</li>
+</ol>
+<p class="note">This is a habit list, not a complete design review. Official product constraints and key hygiene are documented on <a href="https://siberai.net/en/security">SiberAI’s security pages</a>; first-time setup is in the <a href="https://siberai.net/en/docs/quickstart">quickstart</a>. Use those pages when the question is “how do we configure the product?”, and this checklist when the question is “what must this team stop pasting into any model?”</p>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>These checklists are educational. They are not a penetration test, a compliance certification, or permission to touch a system you do not administer. Official product documentation: <a href="https://siberai.net/en">siberai.net</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

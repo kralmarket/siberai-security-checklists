@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incident first-hour checklist — SiberAI Security Checklists</title>
+  <meta name="description" content="A first-hour incident response checklist for a small team: contain, preserve, communicate, and write down what you actually know.">
+  <meta property="og:title" content="Incident first-hour checklist — SiberAI Security Checklists">
+  <meta property="og:description" content="A first-hour incident response checklist for a small team: contain, preserve, communicate, and write down what you actually know.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">SiberAI Security Checklists</a>
+    <nav><a href="index.html">All checklists</a> · <a href="https://siberai.net/en">siberai.net</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<nav class="crumb"><a href="index.html">Checklists</a> · Incident first hour</nav>
+<h1>Incident first-hour checklist</h1>
+<p>The first hour is for decisions you will not regret, not for a complete forensic report. Work only on systems you are responsible for, and involve whoever owns legal or communications if the event is already public or involves personal data.</p>
+<h2>Orient</h2>
+<ol class="checks">
+<li>Write a one-sentence description of what you know, not what you fear: “Payroll exports failed after 10:12; several users reported a password-reset mail they did not request.”</li>
+<li>Name an incident lead, even if it is temporarily you, so two people do not wipe the same host.</li>
+<li>Start a single timeline (a document, not a dozen chat threads) with timestamps in one time zone.</li>
+</ol>
+<h2>Contain without destroying evidence</h2>
+<ol class="checks">
+<li>Disable compromised accounts and revoke sessions or tokens before you rebuild anything.</li>
+<li>Isolate an affected host at the network level if you can; do not immediately “clean it with an antivirus click and carry on” if you may need memory or disk later.</li>
+<li>Take a snapshot or image only if you already know how to do that safely on that platform; a botched snapshot can be worse than waiting for someone who does.</li>
+<li>Do not run random “fixer” tools from a search result on a production host.</li>
+</ol>
+<h2>Communicate and close the hour</h2>
+<ol class="checks">
+<li>Tell the smallest group that needs to know: technical owner, a manager, and whoever talks to customers if they are already affected.</li>
+<li>List what is still uncertain, so the next hour is not spent rediscovering the same gaps.</li>
+<li>Hand off a short status: what changed, what is still open, who is doing what next.</li>
+</ol>
+<p class="note">You can use <a href="https://siberai.net/en">SiberAI</a> afterwards to tidy a timeline into plain language, provided the draft does not include secrets, personal data dumps or raw packet captures. The <a href="https://siberai.net/en/security">security notes</a> describe that limit. Product configuration itself belongs in the <a href="https://siberai.net/en/docs/quickstart">quickstart</a>, not in an incident channel.</p>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>These checklists are educational. They are not a penetration test, a compliance certification, or permission to touch a system you do not administer. Official product documentation: <a href="https://siberai.net/en">siberai.net</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

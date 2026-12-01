@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud account hygiene checklist — SiberAI Security Checklists</title>
+  <meta name="description" content="A defensive checklist for personal or small-team cloud accounts: identity, access keys, storage exposure, and billing alerts.">
+  <meta property="og:title" content="Cloud account hygiene checklist — SiberAI Security Checklists">
+  <meta property="og:description" content="A defensive checklist for personal or small-team cloud accounts: identity, access keys, storage exposure, and billing alerts.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">SiberAI Security Checklists</a>
+    <nav><a href="index.html">All checklists</a> · <a href="https://siberai.net/en">siberai.net</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<nav class="crumb"><a href="index.html">Checklists</a> · Cloud account hygiene</nav>
+<h1>Cloud account hygiene checklist</h1>
+<p>A “small” cloud account can still publish a bucket to the world or leave an access key in a git history. Work only in accounts and projects you are authorised to change.</p>
+<h2>Identity and access</h2>
+<ol class="checks">
+<li>Put a unique, manager-stored password and MFA on the root or owner account, then stop using that account for daily work.</li>
+<li>Create a day-to-day identity with only the permissions it needs. Administrators should be a short, named list, not a shared mailbox login.</li>
+<li>Review access keys and personal tokens this month: who created them, where they live, and whether they can be replaced by a short-lived role or a workload identity.</li>
+<li>Delete or rotate any key that has ever been in a chat, a screenshot, or a repository, even a private one.</li>
+</ol>
+<h2>Storage and exposure</h2>
+<ol class="checks">
+<li>List storage buckets and file shares, and confirm that “public” or “any anonymous user” is intentional. A typo here is a very common incident.</li>
+<li>Turn on access logging for the buckets that hold customer or backup data, and know where those logs land.</li>
+<li>Check that security groups or firewall rules do not leave administrative ports open to the whole internet “for a test” from last quarter.</li>
+</ol>
+<h2>Billing is a security control</h2>
+<ol class="checks">
+<li>Set a billing alert at an amount that would surprise you. Stolen keys often show up as a compute bill before anyone reads a security email.</li>
+<li>Confirm that the contact email and phone for the account still belong to someone who works there.</li>
+</ol>
+<p class="note">If an assistant helps you draft a review plan, keep account IDs, key material and console dumps off the prompt. See the <a href="https://siberai.net/en/security">SiberAI security notes</a> and, for ordinary product setup, the <a href="https://siberai.net/en/docs/quickstart">quickstart</a>. This checklist is about the habits around a cloud account, not a replacement for the provider’s own IAM documentation.</p>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>These checklists are educational. They are not a penetration test, a compliance certification, or permission to touch a system you do not administer. Official product documentation: <a href="https://siberai.net/en">siberai.net</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
